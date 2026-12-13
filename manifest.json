@@ -1,0 +1,27 @@
+{
+  "name": "チョウカイレンラク｜職員朝会の連絡事項をまとめて表示・印刷",
+  "short_name": "チョウカイレンラク",
+  "description": "連絡：日付（いつの朝会か）・だれから・だれに（全体／1〜3学年／担任／部活顧問／分掌）・分類（行事・提出物・生徒指導・会議・その他）・内容・締め切り・重要（★）・「生徒に伝える」チェック。並び：重要→締め切りが近い→だれに。くり返し：毎週○",
+  "id": "/choukai-renraku/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
